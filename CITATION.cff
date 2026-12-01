@@ -1,0 +1,49 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "本朝醫蹟（京都大學五冊本）轉錄 / Honchō iseki: Transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-02",
+  "repository-code": "https://github.com/poplolioi11/honcho-iseki-kyoto-rb00005183",
+  "url": "https://github.com/poplolioi11/honcho-iseki-kyoto-rb00005183",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "醫家傳記",
+    "Physician Biographies",
+    "宮廷醫師",
+    "Court Physicians",
+    "醫學制度",
+    "Medical Institutions",
+    "家譜",
+    "Genealogy",
+    "歷史文獻",
+    "Historical Sources",
+    "江戶時代",
+    "Edo Period",
+    "漢文",
+    "Classical Chinese",
+    "本朝醫蹟",
+    "本朝医蹟",
+    "Honchō iseki",
+    "報恩鈔",
+    "報恩抄",
+    "山科元幹",
+    "佛教醫學",
+    "Buddhist Medicine",
+    "抄本",
+    "Manuscripts"
+  ],
+  "doi": "10.5281/zenodo.24727376"
+}
